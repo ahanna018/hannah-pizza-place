@@ -1,0 +1,639 @@
+
+/*MAJOR & GENRAL RULES_________________________________*/
+
+html {
+    box-sizing:border-box;
+    scroll-behavior: smooth;
+}
+
+*, *:before, *:after {
+    box-sizing:inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    background-color: #5eb8fd;
+    height: auto;
+    margin: 0;
+}
+
+div {
+   color: black; 
+}
+
+summary {
+    position: sticky;
+}
+
+details > summary {
+    list-style: none;
+}
+details > summary::-webkit-details-marker {
+    display: none;
+}
+
+ a {
+    color: black;
+    font-display: none;
+    text-decoration: none;
+ }
+
+ h1 {
+    font-family:"calmetta", serif;
+    font-weight: 400;
+    font-size: 50px;
+ }
+
+ h2 {
+    font-family:"ivypresto-display", serif;
+    font-weight: 600;
+    font-size: 55px;
+    margin: .5em 0 0 0;
+ }
+
+ h3 {
+    font-family:"calmetta", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+ }
+
+ h4 {
+    font-family:"calmetta", sans-serif;
+    font-size: 18px;
+ }
+
+ p {
+    font-family:"calmetta", sans-serif;
+    font-size: 1.15em;
+    line-height: 1.35;
+ }
+
+ ul {
+    list-style-type: none;
+ }
+
+hr {
+    border: 2px black solid;
+}
+
+ /*NAV_________________________________*/
+ nav {
+    font-family: 'ivypresto-display',serif;
+    font-size: 4em;
+    height: 2em;
+    background-color: red;
+    border-color: black;
+    border: double .15em;
+    outline: 2.5px solid black;
+    outline-offset: 2.5px;
+    box-shadow: 0 0 0 2.5px red;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    position: relative;
+    z-index: 4;
+}
+
+.redbox {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 8em;
+    width: 100%;
+    background-color: red;
+    z-index: 2;
+}
+
+.button {
+    position: relative;
+    top: .275em;
+    width: 1em;
+    max-height: auto;
+}
+
+.x {
+    position: relative;
+    top: .275em;    
+    width: 1em;
+    max-height: auto;
+    display: none;
+}
+
+.title {
+    grid-column: 1 /span 2;
+    margin: .15em 0 .25em .25em;
+}
+
+.drop  {
+    grid-column: 4 /span 1;
+    text-align: right;  
+    height: 1.8535em;
+    background-color: red;  
+    border-bottom: 10px double black;
+    padding: 0 .5em;
+    position: relative;
+    z-index: 4;
+}
+
+details[open] {
+    height: auto;
+
+    .button {
+        display: none;
+    }
+
+    .x {
+        display: revert;
+    }
+} 
+
+/*INFORMATION SEC_________________________________*/
+.tab1 {
+    display: grid;
+    grid-template-columns: 1.25fr 1.5fr .5fr;
+    font-family:"calmetta", sans-serif;    
+}
+
+.location {
+    background-color: #fdf178;
+    margin: 4em 0;
+    padding: 0 4em 3em 3em;
+    grid-column: 2;
+    position: relative;
+    z-index: 3;
+}
+
+.location h1 {
+    margin-bottom: 0;
+}
+
+.location h3 {
+    font-size: 1.75em;
+    font-weight: 400;
+    margin-bottom: .2em ;
+}
+
+.location ul {
+    position: relative;
+    left: -1em;
+    font-size: 1.25em;
+    line-height: 2;
+    margin: 0;
+}
+
+.leftalgn {
+    text-align: right;
+}
+
+.location p {
+    font-size: 1.2em;
+    margin: .5em 0;
+}
+
+.hours {
+    display: grid;
+    grid-template-columns: 1fr .5fr;
+    grid-column: 1 / 1;
+}
+
+.handpizza {
+    position: absolute;
+    top: 1em;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+}
+
+/*ABOUT US SEC_________________________________*/
+.clouds {
+    position: absolute;
+    top: -2.5em;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+}
+
+.tab2 {
+    display: grid;
+    grid-template-columns: 1.25fr 1.5fr .5fr;    
+}
+
+.about {
+    background-color: #fdf178;
+    margin: 15em 0 40em 0;
+    padding: 10em 4em 0 4em;
+    grid-column: 2;
+    position: relative;
+    top:-7.5em;
+    z-index: 1;
+    border-left: .35em solid black;
+    border-right: .35em solid black;
+    outline: .5em double black;
+    outline-offset: .2em;
+    height: 70em;
+    line-height: 1.5;
+}
+
+.pizzaman { 
+    position: absolute;   
+    top: 60em;
+    left: 4em;
+    z-index: 2;
+    width: 30%;
+}
+
+.grass {
+    position: absolute;
+    top: 70em;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+}
+
+/*MENU_________________________________*/
+
+.menuimg {    
+    position: relative;
+    top: -41.5em;
+}
+
+.byo {
+    position: absolute;
+    top: 71.75em;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+}
+
+.menu {
+    position: relative;
+    top: -43.5em;
+    background-color: #e5dcbe;
+    margin: 5em;
+    padding: 0 2.5em 2.5em 2.5em;
+    border: .35em solid black;
+    outline: 1em double black;
+    outline-offset: .35em;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 90px;
+}
+
+.menucontainer {
+    margin-bottom: -35.5em;
+}
+
+.section1 {
+    grid-column: 1 / 3;
+}
+
+.section1 hr {
+    border: 1px solid black;
+    width: 75%;
+    margin: 20px 0;
+    margin-right: auto;
+}
+
+.section2 {
+    grid-column: auto;
+}
+
+.menuhead {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 15px;
+    align-items: start;
+}
+
+.menuhead h4 {
+    margin: 0;
+}
+
+.menuhead h3 {
+    margin: 0;
+}
+
+.section2 hr {
+    margin: 5% 0;
+    border: none;
+}
+
+.menuhead p {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.byoprices {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    margin: 0 0 0 1.5em;
+}
+
+/* DRINKS TWO COLUMN LAYOUT */
+
+.drinkcolumns {
+    grid-column: 1 / 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+}
+
+.drinkleft,
+.drinkright {
+    min-width: 0;
+}
+
+.drinkcolumns .section1,
+.drinkcolumns .section2 {
+    grid-column: auto;
+}
+
+/*FOOTER_________________________________*/
+
+.grass2 {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.footer {    
+    height: auto;
+    background-color: red;
+    border-color: black;
+    border: double .15em;
+    outline: 2.5px solid black;
+    outline-offset: 2.5px;
+    box-shadow: 0 0 0 2.5px red;   
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-column: 1; 
+    justify-items: center;
+    position: relative;
+    z-index: 4;
+}
+
+.top{
+    display: inline-block;
+    text-align: center;
+    font-family: "calmetta", serif;
+    font-size: 24px;
+    color: black;
+    background-color: #fdf178;
+    border: 2px solid black;
+    outline: 2.5px solid black;
+    outline-offset: 2.5px;
+    box-shadow: 0 0 0 2.5px red;
+    padding: 10px 25px;
+    margin: 20px 0;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.top:hover {
+    background-color: black;
+    color: white;
+}
+
+.section3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-column: 1 / 1;
+}
+
+.section4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column: 1 / -1;
+    justify-items: center;
+}
+
+
+/* SMALL SCREENS */
+@media (max-width: 700px) {
+
+    /* GENERAL TEXT */
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    h4 {
+        font-size: 15px;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    /* NAVIGATION */
+    nav {
+        font-size: 2em;
+        height: 1.76em;
+        display: grid;
+        grid-template-columns: 1fr auto;
+    }
+
+    .redbox {
+        display: none;
+    }
+
+    .title {
+        grid-column: 1;
+        font-size: 26px;
+    }
+
+    .drop {
+        font-size: .9em;
+        grid-column: 2;
+        height: 1.5em;
+        text-align: right;
+        border-bottom: none;
+    }
+
+    .button,
+    .x {
+        width: .8em;
+    }
+
+    /* LOCATION */
+    .tab1 {
+        grid-template-columns: 1fr;
+    }
+
+    .location {
+        grid-column: 1;
+        margin: 2em 1em;
+        padding: 1.5em;
+        border: solid black;
+        outline: .25em double black;
+        outline-offset: 1px;
+    }
+
+    .hours {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .location ul {
+        font-size: 1em;
+        padding-left: 0;
+        left: 0;
+    }
+
+    /* ABOUT US */
+    .tab2 {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        grid-column: 1;
+        height: auto;
+        margin: 2em 1em;
+        padding: 2em 1.5em;
+        top: 0;
+        border-top: solid black;
+        border-bottom: solid black;
+    }
+
+    .handpizza,
+    .pizzaman {
+        display: none;
+    }
+    
+    .clouds,
+    .grass {
+        width: 100%;
+        position: absolute;
+        z-index: 3;
+    }
+
+    .clouds {
+        position: absolute;
+        top: 13.5em;
+    }
+
+    .grass {
+        position: absolute;
+        top: 58.75em;
+    }
+
+    .menuimg {
+        display: block;
+        position: relative;
+        top: 0;
+        width: 100%;
+    }
+
+    .byo {
+        position: relative;
+        top: -.65em;
+        width: 100%;
+    }
+
+
+    /* MENU CONTAINER */
+    .menucontainer {
+        margin-top: -1em;
+        margin-bottom: 0;
+    }
+
+    .menu {
+        position: relative;
+        top: 0;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin: 4em 2em;
+        padding: 1em;
+    }
+
+    .section1 {
+        grid-column: 1;
+    }
+
+    .section2 {
+        grid-column: 1;
+    }
+
+    /* MENU ITEM NAMES AND PRICES */
+    .menuhead {
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+    }
+
+    .menuhead h3 {
+        font-size: 17px;
+    }
+
+    .menuhead h4 {
+        font-size: 14px;
+        text-align: right;
+    }
+
+    .menuhead p {
+        white-space: normal;
+    }
+
+    /* BUILD YOUR OWN PIZZA */
+    .byoprices {
+        grid-column: 1;
+        grid-template-columns: 1fr auto;
+        gap: 10px;
+        margin: 0;
+    }
+
+    .byoprices p {
+        font-size: .95em;
+    }
+
+    /* DRINKS AND APPETIZERS */
+    .drinkcolumns {
+        grid-column: 1;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .drinkcolumns .section1,
+    .drinkcolumns .section2 {
+        grid-column: 1;
+    }
+
+    /* GRASS AND FOOTER */
+    .grass2 {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 1em;
+        text-align: center;
+    }
+
+    .section3,
+    .section4 {
+        grid-column: 1;
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .section4 h4 {
+        margin: .5em;
+        overflow-wrap: anywhere;
+    }
+
+    .top {
+        font-size: 18px;
+    }
+}
